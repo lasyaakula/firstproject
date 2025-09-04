@@ -1,1 +1,2 @@
-# firstproject
+print("Hello from GitHub!")
+
